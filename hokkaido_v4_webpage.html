@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>北海道道南之旅 Ver.4 | 2026.08.04–08.13</title>
+<style>
+:root {
+  --navy:#0D2137; --teal:#1A7F8E; --gold:#D4A843;
+  --light:#F4F8FA; --white:#fff; --mid:#5A6A72;
+  --forest:#2D6A4F; --indigo:#3A3A8C; --cream:#FEF9EF;
+  --red:#C0392B; --workblue:#1565C0; --volcano:#8B4513;
+  --text:#1A1A2E;
+
+  /* ── 住宿色彩系統：粉柔版 ── */
+  --h1-bg:#F0FAF9; --h1-dot:#7BBFB8; --h1-bar:#D6EFED; --h1-label:#4A9490;   /* 支笏湖　薄荷霧 */
+  --h2-bg:#FFFBF0; --h2-dot:#D4A843; --h2-bar:#FAE9B8; --h2-label:#A07830;   /* 洞爺湖　奶油金 */
+  --h3-bg:#F2F4FC; --h3-dot:#8A9CC8; --h3-bar:#D8DEED; --h3-label:#5B6A9A;   /* 大沼　粉藍霧 */
+  --h4-bg:#FEF5F7; --h4-dot:#C48A9A; --h4-bar:#F2D0D8; --h4-label:#96566A;   /* 松前　胭脂粉 */
+  --h5-bg:#F0F6FF; --h5-dot:#7AA4CC; --h5-bar:#C8DDEF; --h5-label:#4A7AA0;   /* 函館3晚　天空藍 */
+  --h6-bg:#F8F3FC; --h6-dot:#AA88C4; --h6-bar:#E2D0EF; --h6-label:#7A56A0;   /* 札幌　薰衣草 */
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Helvetica Neue','Hiragino Kaku Gothic ProN',Arial,sans-serif;
+     background:var(--light);color:var(--text);line-height:1.6;}
+
+/* ── NAV ── */
+nav{background:var(--navy);padding:0 1.5rem;position:sticky;top:0;z-index:100;
+    display:flex;align-items:center;justify-content:space-between;height:50px;
+    box-shadow:0 2px 10px rgba(0,0,0,.5);}
+.nav-logo{color:var(--gold);font-weight:700;font-size:.9rem;letter-spacing:1px;}
+.nav-ver{background:var(--gold);color:var(--navy);font-size:.68rem;font-weight:700;
+         padding:.12rem .45rem;border-radius:4px;margin-left:.4rem;}
+nav ul{list-style:none;display:flex;gap:1.2rem;}
+nav ul a{color:#C8DCE5;text-decoration:none;font-size:.8rem;transition:color .2s;}
+nav ul a:hover{color:var(--gold);}
+
+/* ── HERO ── */
+.hero{background:linear-gradient(140deg,#0D2137 0%,#0A3550 45%,#1A5C3A 100%);
+      padding:3.5rem 2rem 3rem;text-align:center;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;inset:0;opacity:.04;
+  background-image:repeating-linear-gradient(45deg,#1A7F8E 0,#1A7F8E 1px,transparent 0,transparent 50%);
+  background-size:18px 18px;}
+.hero-ver{background:var(--gold);color:var(--navy);padding:.28rem 1.1rem;border-radius:20px;
+          font-size:.82rem;font-weight:700;letter-spacing:2px;margin-bottom:.9rem;display:inline-block;}
+.hero h1{font-size:clamp(2rem,5vw,3.8rem);color:#fff;font-weight:700;
+         letter-spacing:.12em;margin-bottom:.35rem;}
+.hero h2{font-size:clamp(.85rem,1.8vw,1.3rem);color:var(--gold);font-style:italic;
+         letter-spacing:.08em;margin-bottom:.7rem;}
+.hero-date{color:#A8D5B5;font-size:.88rem;margin-bottom:1.2rem;}
+.car-confirmed{background:rgba(26,127,142,.25);border:1px solid var(--teal);
+               border-radius:8px;padding:.55rem 1.4rem;color:#fff;font-size:.88rem;
+               margin-bottom:.8rem;display:inline-block;}
+.car-confirmed strong{color:var(--gold);}
+.hero-route{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);
+            border-radius:40px;padding:.5rem 1.6rem;color:#C8DCE5;font-size:.85rem;margin-bottom:.8rem;}
+.ver4-note{background:rgba(45,106,79,.35);border:1px solid var(--forest);border-radius:8px;
+           padding:.5rem 1.4rem;color:#A8D5B5;font-size:.8rem;margin-top:.5rem;}
+.ver4-note strong{color:var(--gold);}
+.hero-tags{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:center;margin-top:1.2rem;}
+.hero-tag{background:rgba(26,127,142,.28);border:1px solid var(--teal);color:#fff;
+          padding:.3rem .85rem;border-radius:6px;font-size:.8rem;}
+
+/* ── SECTIONS ── */
+section{max-width:980px;margin:0 auto;padding:3rem 1.4rem;}
+.sec-title{font-size:1.45rem;color:var(--navy);font-weight:700;margin-bottom:.3rem;
+           display:flex;align-items:center;gap:.55rem;}
+.sec-title::after{content:'';flex:1;height:2px;background:linear-gradient(to right,var(--teal),transparent);}
+.sec-sub{color:var(--mid);font-size:.85rem;margin-bottom:1.8rem;}
+
+/* ── LEGEND ── */
+.legend{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem;
+        padding:.8rem 1rem;background:#fff;border-radius:8px;
+        box-shadow:0 1px 6px rgba(13,33,55,.06);}
+.legend-item{display:flex;align-items:center;gap:.4rem;font-size:.78rem;color:var(--mid);}
+.legend-dot{width:12px;height:12px;border-radius:50%;flex-shrink:0;}
+.legend-move{width:12px;height:12px;border-radius:2px;
+             background:repeating-linear-gradient(45deg,#888 0,#888 2px,transparent 2px,transparent 5px);
+             border:1px solid #aaa;flex-shrink:0;}
+
+/* ── ACCORDION ── */
+.days-list{display:flex;flex-direction:column;gap:.45rem;}
+
+.day-acc{border-radius:10px;overflow:hidden;box-shadow:0 2px 10px rgba(13,33,55,.07);
+         transition:box-shadow .2s;position:relative;}
+.day-acc:hover{box-shadow:0 4px 18px rgba(13,33,55,.13);}
+
+/* 左側住宿色條 — 4px 粗 */
+.day-acc::before{content:'';position:absolute;left:0;top:0;bottom:0;width:5px;border-radius:10px 0 0 10px;}
+.day-acc[data-hotel="h1"]::before{background:var(--h1-dot);}
+.day-acc[data-hotel="h2"]::before{background:var(--h2-dot);}
+.day-acc[data-hotel="h3"]::before{background:var(--h3-dot);}
+.day-acc[data-hotel="h4"]::before{background:var(--h4-dot);}
+.day-acc[data-hotel="h5"]::before{background:var(--h5-dot);}
+.day-acc[data-hotel="h6"]::before{background:var(--h6-dot);}
+.day-acc[data-hotel="dep"]::before{background:linear-gradient(180deg,var(--h6-dot),var(--navy));}
+
+/* 移動日：虛線框 */
+.day-acc.move-day{border:2px dashed #AAB4C0;box-shadow:0 2px 8px rgba(13,33,55,.05);}
+.day-acc.move-day::before{width:5px;}
+
+.day-btn{width:100%;border:none;cursor:pointer;
+         display:flex;align-items:center;padding:.82rem 1rem .82rem 1.3rem;gap:.82rem;
+         text-align:left;transition:background .15s;}
+/* 背景跟住宿色 */
+.day-acc[data-hotel="h1"] .day-btn{background:var(--h1-bg);}
+.day-acc[data-hotel="h2"] .day-btn{background:var(--h2-bg);}
+.day-acc[data-hotel="h3"] .day-btn{background:var(--h3-bg);}
+.day-acc[data-hotel="h4"] .day-btn{background:var(--h4-bg);}
+.day-acc[data-hotel="h5"] .day-btn{background:var(--h5-bg);}
+.day-acc[data-hotel="h6"] .day-btn{background:var(--h6-bg);}
+.day-acc[data-hotel="dep"] .day-btn{background:#ECEFF1;}
+.day-btn:hover{filter:brightness(.97);}
+
+.day-dot{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;
+         justify-content:center;font-weight:700;font-size:.82rem;color:#fff;flex-shrink:0;}
+.day-acc[data-hotel="h1"] .day-dot{background:var(--h1-dot);}
+.day-acc[data-hotel="h2"] .day-dot{background:var(--h2-dot);}
+.day-acc[data-hotel="h3"] .day-dot{background:var(--h3-dot);}
+.day-acc[data-hotel="h4"] .day-dot{background:var(--h4-dot);}
+.day-acc[data-hotel="h5"] .day-dot{background:var(--h5-dot);}
+.day-acc[data-hotel="h6"] .day-dot{background:var(--h6-dot);}
+.day-acc[data-hotel="dep"] .day-dot{background:var(--navy);}
+
+.day-meta{flex:1;}
+.day-meta h3{font-size:.94rem;font-weight:600;color:var(--navy);line-height:1.3;}
+.day-meta .day-sub{font-size:.77rem;margin-top:.1rem;}
+.day-acc[data-hotel="h1"] .day-sub{color:var(--h1-label);}
+.day-acc[data-hotel="h2"] .day-sub{color:var(--h2-label);}
+.day-acc[data-hotel="h3"] .day-sub{color:var(--h3-label);}
+.day-acc[data-hotel="h4"] .day-sub{color:var(--h4-label);}
+.day-acc[data-hotel="h5"] .day-sub{color:var(--h5-label);}
+.day-acc[data-hotel="h6"] .day-sub{color:var(--h6-label);}
+.day-acc[data-hotel="dep"] .day-sub{color:var(--mid);}
+
+/* 住宿標籤 */
+.hotel-tag{display:inline-flex;align-items:center;gap:.3rem;border-radius:20px;
+           padding:.14rem .65rem;font-size:.72rem;font-weight:600;white-space:nowrap;margin-left:.4rem;}
+.day-acc[data-hotel="h1"] .hotel-tag{background:var(--h1-dot);color:#fff;}
+.day-acc[data-hotel="h2"] .hotel-tag{background:var(--h2-dot);color:#fff;}
+.day-acc[data-hotel="h3"] .hotel-tag{background:var(--h3-dot);color:#fff;}
+.day-acc[data-hotel="h4"] .hotel-tag{background:var(--h4-dot);color:#fff;}
+.day-acc[data-hotel="h5"] .hotel-tag{background:var(--h5-dot);color:#fff;}
+.day-acc[data-hotel="h6"] .hotel-tag{background:var(--h6-dot);color:#fff;}
+
+/* 移動指示箭頭在右上角 */
+.move-indicator{position:absolute;top:.5rem;right:2.5rem;font-size:.7rem;font-weight:700;
+                color:var(--red);letter-spacing:.04em;opacity:.85;}
+
+.day-chevron{font-size:.95rem;color:var(--mid);transition:transform .28s;flex-shrink:0;}
+.day-acc.open .day-chevron{transform:rotate(180deg);}
+
+/* badges */
+.tag-special{background:var(--gold);color:var(--navy);font-size:.63rem;font-weight:700;
+             padding:.1rem .38rem;border-radius:3px;vertical-align:middle;margin-left:.3rem;}
+.tag-new{background:var(--forest);color:#fff;font-size:.63rem;font-weight:700;
+         padding:.1rem .38rem;border-radius:3px;vertical-align:middle;margin-left:.3rem;}
+.tag-work{background:var(--workblue);color:#fff;font-size:.63rem;font-weight:700;
+          padding:.1rem .38rem;border-radius:3px;vertical-align:middle;margin-left:.3rem;}
+.tag-warn{background:var(--red);color:#fff;font-size:.63rem;font-weight:700;
+          padding:.1rem .38rem;border-radius:3px;vertical-align:middle;margin-left:.3rem;}
+.tag-v4{background:#7B1FA2;color:#fff;font-size:.63rem;font-weight:700;
+        padding:.1rem .38rem;border-radius:3px;vertical-align:middle;margin-left:.3rem;}
+
+/* body panel */
+.day-body{display:none;border-top:1px solid rgba(0,0,0,.06);}
+.day-acc.open .day-body{display:block;}
+
+.hotel-bar{padding:.42rem 1.3rem;font-size:.78rem;border-bottom:1px solid rgba(0,0,0,.06);
+           display:flex;align-items:center;gap:.4rem;}
+.day-acc[data-hotel="h1"] .hotel-bar{background:var(--h1-bar);color:var(--h1-label);}
+.day-acc[data-hotel="h2"] .hotel-bar{background:var(--h2-bar);color:var(--h2-label);}
+.day-acc[data-hotel="h3"] .hotel-bar{background:var(--h3-bar);color:var(--h3-label);}
+.day-acc[data-hotel="h4"] .hotel-bar{background:var(--h4-bar);color:var(--h4-label);}
+.day-acc[data-hotel="h5"] .hotel-bar{background:var(--h5-bar);color:var(--h5-label);}
+.day-acc[data-hotel="h6"] .hotel-bar{background:var(--h6-bar);color:var(--h6-label);}
+.day-acc[data-hotel="dep"] .hotel-bar{background:#ECEFF1;color:var(--mid);}
+
+.items-list{padding:.65rem 1.3rem .9rem;background:#fff;}
+.item{display:flex;gap:.6rem;padding:.3rem 0;border-bottom:1px solid #F0F4F6;
+      font-size:.84rem;align-items:flex-start;}
+.item:last-child{border-bottom:none;}
+.item .ico{font-size:.95rem;flex-shrink:0;margin-top:.12rem;}
+.item.warn span{color:var(--red);font-weight:600;}
+.item.ver4new{background:#F1F8E9;border-radius:4px;padding:.3rem .5rem;margin:.1rem 0;}
+.item.ver4new span{color:#2E7D32;}
+
+/* ── COLOR LEGEND TABLE ── */
+.legend-table{width:100%;border-collapse:collapse;font-size:.83rem;margin-bottom:1.5rem;}
+.legend-table td{padding:.5rem .8rem;border:1px solid #DDE8EC;vertical-align:middle;}
+.legend-table .swatch{width:18px;height:18px;border-radius:4px;display:inline-block;vertical-align:middle;margin-right:.4rem;}
+.legend-table .nights{color:var(--mid);font-size:.78rem;}
+
+/* ── RENTAL INFO ── */
+.rental-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;}
+.rental-card{background:#fff;border-radius:10px;padding:1rem;
+             box-shadow:0 2px 8px rgba(13,33,55,.06);}
+.rental-card.highlight{border:2px solid var(--red);background:#FFF5F5;}
+.rental-card h4{font-size:.86rem;color:var(--navy);margin-bottom:.3rem;}
+.rental-card .rval{font-size:.88rem;color:var(--text);}
+.rental-card.highlight .rval{color:var(--red);font-weight:700;font-size:.95rem;}
+
+/* ── ACCOMMODATION TABLE ── */
+.acc-wrap{overflow-x:auto;}
+table{width:100%;border-collapse:collapse;font-size:.82rem;}
+thead th{background:var(--forest);color:#fff;padding:.7rem .9rem;
+         text-align:left;font-weight:600;white-space:nowrap;}
+tbody tr:hover{filter:brightness(.97);}
+tbody td{padding:.6rem .9rem;border-bottom:1px solid #DDE8EC;vertical-align:middle;}
+.swatch-td{display:flex;align-items:center;gap:.5rem;}
+.sw{width:14px;height:14px;border-radius:3px;flex-shrink:0;}
+
+/* ── TIPS ── */
+.info-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1rem;}
+.info-card{background:#fff;border-radius:10px;padding:1rem 1.1rem;
+           display:flex;gap:.7rem;box-shadow:0 2px 6px rgba(13,33,55,.05);}
+.info-icon{font-size:1.3rem;flex-shrink:0;}
+.info-card h4{font-size:.86rem;color:var(--navy);margin-bottom:.15rem;}
+.info-card p{font-size:.79rem;color:var(--mid);}
+
+.bg-cream{background:var(--cream);}
+
+footer{background:var(--navy);color:#8DBCD0;text-align:center;padding:2rem;
+       font-size:.82rem;margin-top:3rem;}
+footer strong{color:var(--gold);}
+
+@media(max-width:560px){nav ul{display:none;}.hero h1{font-size:1.8rem;}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">🗾 北海道 2026 <span class="nav-ver">Ver.4</span></div>
+  <ul>
+    <li><a href="#itinerary">行程</a></li>
+    <li><a href="#rental">租車</a></li>
+    <li><a href="#hotels">住宿</a></li>
+    <li><a href="#tips">實用資訊</a></li>
+  </ul>
+</nav>
+
+<div class="hero">
+  <div class="hero-ver">Ver. 4 　住宿色彩版　最終確認版</div>
+  <h1>北海道道南之旅</h1>
+  <h2>Hokkaido Oshima Peninsula Journey 2026</h2>
+  <div class="hero-date">2026年8月4日（火）〜 8月13日（木）　10天9夜</div>
+  <div class="car-confirmed">🚗 <strong>ニッポンレンタカー 確認済</strong>　新千歲空港 8/4 14:30 取車　→　札幌駅前 8/11 19:30 還車　<strong>¥82,350</strong></div>
+  <div class="hero-route">新千歲 → 支笏湖 → 洞爺湖 → 大沼 → 松前 → 函館 → 江差 → 恵山 → 函館3晚 → 大沼 → 札幌</div>
+  <div class="ver4-note">
+    <strong>Ver.4 更新：</strong>住宿色彩標示系統（同色＝同住宿點）／ 8/6 改住大沼・8/7 改住松前 ／ 移動日虛線框提示
+  </div>
+  <div class="hero-tags">
+    <span class="hero-tag">🎨 住宿色彩標示</span>
+    <span class="hero-tag">🏯 松前城</span>
+    <span class="hero-tag">🌋 恵山火山</span>
+    <span class="hero-tag">📷 Leica Q3</span>
+    <span class="hero-tag">🦞 道南海鮮</span>
+    <span class="hero-tag">🎆 洞爺湖煙火</span>
+  </div>
+</div>
+
+<!-- ── ITINERARY ── -->
+<section id="itinerary">
+  <div class="sec-title">📅 逐日行程　Daily Itinerary</div>
+  <div class="sec-sub">同色區塊＝同一住宿地點連住。虛線框＝移動日（需換飯店）。點擊展開詳細行程。</div>
+
+  <!-- 圖例 -->
+  <table class="legend-table">
+    <thead><tr style="background:var(--light);">
+      <th style="width:32%">住宿地點</th><th style="width:22%">對應日期</th><th style="width:10%">晚數</th><th>特色</th>
+    </tr></thead>
+    <tbody>
+      <tr style="background:var(--h1-bg)"><td><span class="swatch" style="background:var(--h1-dot)"></span><strong>支笏湖温泉旅館</strong></td><td>8/4（火）</td><td>1晚</td><td>清澈湖泊・露天風呂・紅鱒懷石</td></tr>
+      <tr style="background:var(--h2-bg)"><td><span class="swatch" style="background:var(--h2-dot)"></span><strong>乃の風リゾート 湖の栖</strong></td><td>8/5（水）</td><td>1晚</td><td>★煙火視角最佳・湖景露天</td></tr>
+      <tr style="background:var(--h3-bg)"><td><span class="swatch" style="background:var(--h3-dot)"></span><strong>大沼プリンスホテル / 鶴雅エプイ</strong></td><td>8/6（木）</td><td>1晚 <span style="color:var(--h3-label);font-size:.75rem">★Ver.4新</span></td><td>晨霧攝影・遊覧船・駒ヶ岳倒影</td></tr>
+      <tr style="background:var(--h4-bg)"><td><span class="swatch" style="background:var(--h4-dot)"></span><strong>松前 旅館（松前城脚下）</strong></td><td>8/7（金）</td><td>1晚 <span style="color:var(--h4-label);font-size:.75rem">★Ver.4新</span></td><td>松前城翌日就地出發・城下町泊</td></tr>
+      <tr style="background:var(--h5-bg)"><td><span class="swatch" style="background:var(--h5-dot)"></span><strong>函館 高品質飯店（同一飯店）</strong></td><td>8/8（土）・8/9（日）・8/10（月）</td><td>3晚</td><td>WiFi穩定・書桌完善・Karen工作日</td></tr>
+      <tr style="background:var(--h6-bg)"><td><span class="swatch" style="background:var(--h6-dot)"></span><strong>札幌 駅近飯店（同一飯店）</strong></td><td>8/11（火）・8/12（水）</td><td>2晚</td><td>駅直結・還車店步行・選物便利</td></tr>
+    </tbody>
+  </table>
+
+  <div class="days-list">
+
+    <!-- D1: 支笏湖 h1 -->
+    <div class="day-acc" data-hotel="h1" id="d1">
+      <button class="day-btn" onclick="tog('d1')">
+        <div class="day-dot">D1</div>
+        <div class="day-meta">
+          <h3>8月4日（火）　新千歲 → 支笏湖
+            <span class="hotel-tag">🏔 支笏湖</span>
+          </h3>
+          <div class="day-sub">支笏湖温泉旅館　｜　CTS 14:30 取車</div>
+        </div>
+        <span class="day-chevron">▾</span>
+      </button>
+      <div class="day-body">
+        <div class="hotel-bar">🏨 支笏湖温泉旅館（鶴雅リゾートスパ水の謌 / 丸駒温泉旅館）</div>
+        <div class="items-list">
+          <div class="item"><span class="ico">✈</span><span>13:30 新千歲機場 CTS 到着（CI130）</span></div>
+          <div class="item"><span class="ico">🚗</span><span><strong>14:30 ニッポンレンタカー 新千歲空港店 取車</strong>（コンパクト AT / ETC / ナビ）</span></div>
+          <div class="item"><span class="ico">🚗</span><span>沿国道276號，約40分鐘抵達支笏湖</span></div>
+          <div class="item"><span class="ico">📸</span><span>Q3 28mm 湖畔廣角夕照，黃金時段 18:30–20:00</span></div>
+          <div class="item"><span class="ico">🍽</span><span>旅館懷石：北寄貝・ヒメマス（紅鱒）</span></div>
+          <div class="item"><span class="ico">♨</span><span>夜間露天風呂，支笏湖最清澈温泉</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- D2: 洞爺湖 h2 -->
+    <div class="day-acc" data-hotel="h2" id="d2">
+      <button class="day-btn" onclick="tog('d2')">
+        <div class="day-dot">D2</div>
+        <div class="day-meta">
+          <h3>8月5日（水）　洞爺湖 + 煙火 <span class="tag-special">必看 20:45</span>
+            <span class="hotel-tag">🌊 洞爺湖</span>
+          </h3>
+          <div class="day-sub">乃の風リゾート 湖の栖　★必住</div>
+        </div>
+        <span class="day-chevron">▾</span>
+      </button>
+      <div class="day-body">
+        <div class="hotel-bar">🏨 乃の風リゾート 湖の栖（ザ天空の露天風呂）★ 煙火視角最佳</div>
+        <div class="items-list">
+          <div class="item"><span class="ico">🌄</span><span>支笏湖日出攝影 04:45，Q3 43mm 晨霧山影</span></div>
+          <div class="item"><span class="ico">🚗</span><span>国道453→276，約1.5小時→洞爺湖</span></div>
+          <div class="item"><span class="ico">🏔</span><span>サイロ展望台，Q3 28mm 廣角全景</span></div>
+          <div class="item"><span class="ico">🏨</span><span>下午 check-in，指定湖景露天風呂客室</span></div>
+          <div class="item"><span class="ico">💥</span><span><strong>⭐ 20:45 洞爺湖長期花火大会</strong>，三腳架，Q3 43mm 煙火水面倒影</span></div>
+          <div class="item"><span class="ico">🦞</span><span>旅館料理：毛蟹・海膽・帆立貝 道南海鮮會席</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- D3: 大沼 h3 ★Ver.4新 移動日 -->
+    <div class="day-acc move-day" data-hotel="h3" id="d3">
+      <div class="move-indicator">移動日 →</div>
+      <button class="day-btn" onclick="tog('d3')">
+        <div class="day-dot">D3</div>
+        <div class="day-meta">
+          <h3>8月6日（木）　大沼公園 深度遊 <span class="tag-v4">Ver.4 新住宿</span>
+            <span class="hotel-tag">🌿 大沼泊</span>
+          </h3>
+          <div class="day-sub">大沼プリンスホテル / 鶴雅リゾート エプイ　★晨霧攝影の最佳選擇</div>
+        </div>
+        <span class="day-chevron">▾</span>
+      </button>
+      <div class="day-body">
+        <div class="hotel-bar">🏨 大沼プリンスホテル 或 大沼鶴雅リゾート エプイ（★晨霧攝影に最適）</div>
+        <div class="items-list">
+          <div class="item"><span class="ico">🚗</span><span>洞爺湖退房，沿道央道南下，約1.5小時抵達大沼公園</span></div>
+          <div class="item"><span class="ico">🌿</span><span>大沼国定公園，駒ヶ岳三湖倒影，Q3 28mm 廣角（Ver.3より深度遊に変更）</span></div>
+          <div class="item"><span class="ico">🚣</span><span>大沼遊覧船 60分，湖上から駒ヶ岳多角度攝影</span></div>
+          <div class="item"><span class="ico">🚴</span><span>大沼環湖自転車，沿途制高攝影點</span></div>
+          <div class="item"><span class="ico">☕</span><span>Coffee Shop BISS，湖景窗邊精品咖啡</span></div>
+          <div class="item ver4new"><span class="ico">🏨</span><span><strong>住大沼！</strong>隔日早起拍晨霧（06:00–07:30 夏季限定夢幻景致）</span></div>
+          <div class="item"><span class="ico">🍽</span><span>晚餐：飯店附設餐廳，道南産ホタテ・ウニ・コーン</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- D4: 松前 h4 ★Ver.4新 移動日 -->
+    <div class="day-acc move-day" data-hotel="h4" id="d4">
+      <div class="move-indicator">移動日 →</div>
+      <button class="day-btn" onclick="tog('d4')">
+        <div class="day-dot">D4</div>
+        <div class="day-meta">
+          <h3>8月7日（金）　大沼晨霧 → 松前城 <span class="tag-v4">Ver.4 新住宿</span>
+            <span class="hotel-tag">🏯 松前泊</span>
+          </h3>
+          <div class="day-sub">松前 城下町旅館（観光ホテル 矢野 / 福山城下 旅館等）</div>
+        </div>
+        <span class="day-chevron">▾</span>
+      </button>
+      <div class="day-body">
+        <div class="hotel-bar">🏨 松前 城下町旅館（観光ホテル 矢野 / 福山城下 旅館 等）　★松前城に最も近い宿</div>
+        <div class="items-list">
+          <div class="item ver4new"><span class="ico">🌅</span><span><strong>大沼晨霧攝影 06:00–07:30</strong>：住大沼的最大優勢！夏季湖面晨霧夢幻限定景致，Q3 43mm 長焦壓縮</span></div>
+          <div class="item"><span class="ico">🍳</span><span>飯店早餐後退房，沿道南西岸国道228號南下</span></div>
+          <div class="item"><span class="ico">🏯</span><span><strong>松前城（松前城）</strong>：北海道唯一現存天守閣，Q3 43mm 城郭石垣細節</span></div>
+          <div class="item"><span class="ico">📸</span><span>松前海岸：Q3 28mm「城×海」廣角，北海道限定獨特構圖</span></div>
+          <div class="item"><span class="ico">🌿</span><span>松前藩屋敷・松前公園，江戸時代城下町的氛圍</span></div>
+          <div class="item ver4new"><span class="ico">🏨</span><span><strong>住松前！</strong>隔日早晨就近出發往江差，省去往返時間，深夜可漫步松前港町</span></div>
+          <div class="item"><span class="ico">🍽</span><span>晚餐：松前産海鮮（松前漆器膳）・松前蟹・松前昆布，城下町飲食文化</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- D5: 函館 h5 (1/3) 移動日 -->
+    <div class="day-acc move-day" data-hotel="h5" id="d5">
+      <div class="move-indicator">移動日 →</div>
+      <button class="day-btn" onclick="tog('d5')">
+        <div class="day-dot">D5</div>
+        <div class="day-meta">
+          <h3>8月8日（土）　松前 → 江差 → 函館 <span class="tag-special">函館連住開始</span>
+            <span class="hotel-tag">🏙 函館 1/3</span>
+          </h3>
+          <div class="day-sub">函館 高品質飯店（8/8・8/9・8/10 同一飯店連住3晚）</div>
+        </div>
+        <span class="day-chevron">▾</span>
+      </button>
+      <div class="day-body">
+        <div class="hotel-bar">🏨 ★ 函館市區 高品質飯店（8/8–8/10 同一飯店連住3晚　WiFi>100Mbps）</div>
+        <div class="items-list">
+          <div class="item"><span class="ico">🌅</span><span>松前港・松前城の朝の景色，Q3 28mm 早晨城×海光線</span></div>
+          <div class="item"><span class="ico">🚗</span><span>沿国道228號北上，途中停靠江差町，車程約1小時</span></div>
+          <div class="item"><span class="ico">🏛</span><span><strong>江差いにしえ街道</strong>：明治・大正木造商家群，北前船文化</span></div>
+          <div class="item"><span class="ico">📸</span><span>Q3 43mm 傍晚斜光街道壓縮，16:00–18:30 黃金時段</span></div>
+          <div class="item"><span class="ico">🚗</span><span>江差→函館 約1.5小時，check-in 連住飯店（★Day1/3）</span></div>
+          <div class="item"><span class="ico">🍽</span><span>晚餐：函館市内 居酒屋，ホタテ・ホッケ・雞串</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- D6: 函館 h5 (2/3) 恵山 -->
+    <div class="day-acc" data-hotel="h5" id="d6">
+      <button class="day-btn" onclick="tog('d6')">
+        <div class="day-dot">D6</div>
+        <div class="day-meta">
+          <h3>8月9日（日）　恵山 火山海岸 <span class="tag-new">新景點</span>
+            <span class="hotel-tag">🏙 函館 2/3</span>
+          </h3>
+          <div class="day-sub">函館 同一飯店（連住 Day 2/3）</div>
+        </div>
+        <span class="day-chevron">▾</span>
+      </button>
+      <div class="day-body">
+        <div class="hotel-bar">🏨 函館市區（★同一飯店 連住 Day 2/3）</div>
+        <div class="items-list">
+          <div class="item"><span class="ico">🌅</span><span>弁慶岬 晨拍 06:30，Q3 28mm 海岬・朝霧・燈塔廣角</span></div>
+          <div class="item"><span class="ico">🌊</span><span>乙部・花磯海岸，奇岩・海食洞・柱狀節理，Q3 28mm</span></div>
+          <div class="item"><span class="ico">🌋</span><span><strong>恵山火山海岸</strong>：活火山地熱・硫磺噴煙・異色岩礁（出發前確認火山活動）</span></div>
+          <div class="item"><span class="ico">♨</span><span>恵山温泉 道の駅なとわ・えさん 火山帶足湯</span></div>
+          <div class="item"><span class="ico">🚗</span><span>傍晚返回函館（約1小時），同飯店免 check-in</span></div>
+          <div class="item"><span class="ico">🍽</span><span>晚餐：根ぼっけ 炉端焼き，ホタテ・雞串・ホッケ一夜干し</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- D7: 函館 h5 (3/3) 工作日 -->
+    <div class="day-acc" data-hotel="h5" id="d7">
+      <button class="day-btn" onclick="tog('d7')">
+        <div class="day-dot">D7</div>
+        <div class="day-meta">
+          <h3>8月10日（月）　函館 遠端工作日 <span class="tag-work">Karen工作</span>
+            <span class="hotel-tag">🏙 函館 3/3</span>
+          </h3>
+          <div class="day-sub">函館 同一飯店（連住 Day 3/3　最後一晚）</div>
+        </div>
+        <span class="day-chevron">▾</span>
+      </button>
+      <div class="day-body">
+        <div class="hotel-bar">🏨 函館市區（★同一飯店 連住 Day 3/3　WiFi>100Mbps・書桌完善）</div>
+        <div class="items-list">
+          <div class="item"><span class="ico">💻</span><span><strong>Karen 全天遠端工作</strong>，飯店 WiFi 穩定・安靜客室・書桌完善</span></div>
+          <div class="item"><span class="ico">📸</span><span>伴侶：トラピスチヌ修道院 08:00，Q3 43mm 磚造・玫瑰花園・晨光</span></div>
+          <div class="item"><span class="ico">🌊</span><span>立待岬，津輕海峽斷崖展望，Q3 28mm 廣角</span></div>
+          <div class="item"><span class="ico">☕</span><span>Café Drip Drop，本地烘焙精品豆，外帶回飯店</span></div>
+          <div class="item"><span class="ico">🛍</span><span>函館蔦屋書店，生活選物・本・設計雜貨</span></div>
+          <div class="item"><span class="ico">🍔</span><span>輕鬆晚餐：函館ラッキーピエロ</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- D8: 函館→大沼→札幌 還車日 移動日 h6 -->
+    <div class="day-acc move-day" data-hotel="h6" id="d8">
+      <div class="move-indicator">移動日 ★還車</div>
+      <button class="day-btn" onclick="tog('d8')">
+        <div class="day-dot">D8</div>
+        <div class="day-meta">
+          <h3>8月11日（火）　函館朝市 → 大沼 → 札幌 ★還車 <span class="tag-warn">16:30出發</span>
+            <span class="hotel-tag">🌆 札幌 1/2</span>
+          </h3>
+          <div class="day-sub">JRタワーホテル日航 / 札幌グランドホテル（8/11–12 連住 駅近）</div>
+        </div>
+        <span class="day-chevron">▾</span>
+      </button>
+      <div class="day-body">
+        <div class="hotel-bar">🏨 ★ JRタワーホテル日航 / 札幌グランドホテル（駅近・還車店步行圏内）</div>
+        <div class="items-list">
+          <div class="item"><span class="ico">🐟</span><span>函館朝市 05:30，活イカ・ウニ丼，最後一次函館晨市（★取消後直接前往大沼亦可）</span></div>
+          <div class="item"><span class="ico">🚗</span><span>沿国道5號北上，約40分抵達大沼公園</span></div>
+          <div class="item"><span class="ico">🌿</span><span>大沼公園輕度散策，大沼展望台，Q3 28mm 三湖全景</span></div>
+          <div class="item warn"><span class="ico">⚠️</span><span>★ 16:30 前出發大沼！道央道→札幌 約2.5小時</span></div>
+          <div class="item warn"><span class="ico">🚗</span><span>★ 19:30 ニッポンレンタカー 札幌駅前店 還車（東区北7条東1丁目）</span></div>
+          <div class="item"><span class="ico">🏨</span><span>還車後步行 check-in 附近飯店（★Day1/2）</span></div>
+          <div class="item"><span class="ico">🍽</span><span>晚餐：すすきの 魚屋の台所，毛蟹・ウニ・ホッケ炭燒</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- D9: 札幌 h6 (2/2) -->
+    <div class="day-acc" data-hotel="h6" id="d9">
+      <button class="day-btn" onclick="tog('d9')">
+        <div class="day-dot">D9</div>
+        <div class="day-meta">
+          <h3>8月12日（水）　札幌 選物・購物日
+            <span class="hotel-tag">🌆 札幌 2/2</span>
+          </h3>
+          <div class="day-sub">札幌駅近（連住 Day 2/2）</div>
+        </div>
+        <span class="day-chevron">▾</span>
+      </button>
+      <div class="day-body">
+        <div class="hotel-bar">🏨 札幌駅近（連住 Day 2/2）</div>
+        <div class="items-list">
+          <div class="item"><span class="ico">☕</span><span>Morihico Coffee 森彦珈琲本店，円山昭和民家，北海道精品咖啡代表</span></div>
+          <div class="item"><span class="ico">🛍</span><span>円山選物：Snow Peak・nanamica・山と道・NORTH FACE 直營</span></div>
+          <div class="item"><span class="ico">📸</span><span>時計台・赤レンガ庁舎 歐式建築攝影，Q3 43mm</span></div>
+          <div class="item"><span class="ico">🏪</span><span>狸小路 7條商店街掃街，大丸B2F 土産補貨</span></div>
+          <div class="item"><span class="ico">🍽</span><span>晚餐：鮨 乃じま 或 ジンギスカン（羊肉・非牛）</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- D10: 回程 dep -->
+    <div class="day-acc" data-hotel="dep" id="d10">
+      <button class="day-btn" onclick="tog('d10')">
+        <div class="day-dot">D10</div>
+        <div class="day-meta">
+          <h3>8月13日（木）　札幌 → 新千歲 → 回程 ✈</h3>
+          <div class="day-sub">15:00 CI130 起飛　ありがとう北海道！</div>
+        </div>
+        <span class="day-chevron">▾</span>
+      </button>
+      <div class="day-body">
+        <div class="hotel-bar">✈ 15:00 起飛　CI130</div>
+        <div class="items-list">
+          <div class="item"><span class="ico">🌅</span><span>北海道神宮 晨拍 06:00，Q3 43mm 鳥居・晨光・禪境</span></div>
+          <div class="item"><span class="ico">☕</span><span>最後一杯咖啡，狸小路附近早晨咖啡</span></div>
+          <div class="item"><span class="ico">🛍</span><span>狸小路最後購物，大丸B2F 白い恋人・六花亭補貨</span></div>
+          <div class="item"><span class="ico">🚌</span><span>11:00 前往新千歲機場（地鐵+JR 約1小時）</span></div>
+          <div class="item"><span class="ico">🛍</span><span>機場 B1 北海道どさんこプラザ 最終補貨</span></div>
+          <div class="item"><span class="ico">✈</span><span><strong>15:00 起飛！ありがとう渡島半島・北海道！</strong></span></div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end days-list -->
+</section>
+
+<!-- ── RENTAL ── -->
+<div class="bg-cream">
+<section id="rental">
+  <div class="sec-title">🚗 租車資訊　確認済</div>
+  <div class="sec-sub">ニッポンレンタカー　お支払合計 ¥82,350</div>
+  <div class="rental-grid">
+    <div class="rental-card"><h4>📍 取車</h4><div class="rval">2026/08/04（火）14:30<br>新千歲空港店<br><small style="color:var(--mid)">千歲市美々758-136 / 050-1712-2970</small></div></div>
+    <div class="rental-card highlight"><h4>📍 還車 ★ 19:30</h4><div class="rval">2026/08/11（月）19:30<br>札幌駅前店<br>⚠️ 大沼 16:30前出發！<br><small style="color:var(--mid)">札幌市東区北7条東1丁目 / 050-1712-2997</small></div></div>
+    <div class="rental-card"><h4>🚙 車両</h4><div class="rval">コンパクト　AT　禁煙<br>カーナビ・ETC・音楽ナビ付</div></div>
+    <div class="rental-card highlight"><h4>💴 お支払</h4><div class="rval">¥84,150 → Pt −1,800<br>★ ¥82,350（現地決済）</div></div>
+  </div>
+</section>
+</div>
+
+<!-- ── ACCOMMODATION ── -->
+<section id="hotels">
+  <div class="sec-title">🏨 住宿計畫 Ver.4</div>
+  <div class="sec-sub">同色＝同住宿地點。8/6–8/7 為 Ver.4 新安排。</div>
+  <div class="acc-wrap">
+  <table>
+    <thead><tr><th>入住</th><th>退房</th><th>晚</th><th>住宿地點</th><th>飯店推薦</th><th>備注</th></tr></thead>
+    <tbody>
+      <tr style="background:var(--h1-bg)"><td>8/4</td><td>8/5</td><td>1</td>
+        <td><div class="swatch-td"><div class="sw" style="background:var(--h1-dot)"></div>支笏湖</div></td>
+        <td>鶴雅リゾートスパ水の謌 / 丸駒温泉旅館</td><td>機場→40分</td></tr>
+      <tr style="background:var(--h2-bg)"><td>8/5</td><td>8/6</td><td>1</td>
+        <td><div class="swatch-td"><div class="sw" style="background:var(--h2-dot)"></div>洞爺湖</div></td>
+        <td>乃の風リゾート 湖の栖 ★必住</td><td>煙火視角最佳 / 旺季早訂</td></tr>
+      <tr style="background:var(--h3-bg)"><td>8/6</td><td>8/7</td><td>1</td>
+        <td><div class="swatch-td"><div class="sw" style="background:var(--h3-dot)"></div>大沼 ★Ver.4新</div></td>
+        <td>大沼プリンスホテル / 大沼鶴雅リゾート エプイ</td><td>晨霧攝影最佳位置</td></tr>
+      <tr style="background:var(--h4-bg)"><td>8/7</td><td>8/8</td><td>1</td>
+        <td><div class="swatch-td"><div class="sw" style="background:var(--h4-dot)"></div>松前 ★Ver.4新</div></td>
+        <td>観光ホテル 矢野 / 城下町旅館 各種</td><td>翌日就地往江差 / 松前昆布・蟹</td></tr>
+      <tr style="background:var(--h5-bg)"><td>8/8</td><td>8/11</td><td><strong>3</strong></td>
+        <td><div class="swatch-td"><div class="sw" style="background:var(--h5-dot)"></div>函館 同一飯店</div></td>
+        <td>La Vista函館ベイ / 函館国際ホテル / JALシティ函館</td><td>★WiFi>100Mbps・書桌 / Karen工作日対応</td></tr>
+      <tr style="background:var(--h6-bg)"><td>8/11</td><td>8/13</td><td><strong>2</strong></td>
+        <td><div class="swatch-td"><div class="sw" style="background:var(--h6-dot)"></div>札幌 駅近</div></td>
+        <td>JRタワーホテル日航 / 札幌グランドホテル</td><td>★駅直結 or 徒步5分 / 還車店步行圈</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<!-- ── TIPS ── -->
+<div class="bg-cream">
+<section id="tips">
+  <div class="sec-title">💡 Ver.4 實用資訊</div>
+  <div class="sec-sub">住宿調整重點・移動提醒・攝影機會</div>
+  <div class="info-grid">
+    <div class="info-card"><span class="info-icon">🌿</span><div><h4 style="color:var(--h3-label)">★ 8/6 住大沼的優勢</h4><p>隔日（8/7）清晨 06:00–07:30 可拍大沼晨霧，夏季湖面霧靄是限定絕景。大沼プリンスホテル or 鶴雅エプイ均可確保早起出發。</p></div></div>
+    <div class="info-card"><span class="info-icon">🏯</span><div><h4 style="color:var(--h4-label)">★ 8/7 住松前的優勢</h4><p>松前城脚下入住，深夜可獨享無遊客的松前城夜景。翌日（8/8）直接往江差，省去從函館出發的往返時間約1小時。</p></div></div>
+    <div class="info-card"><span class="info-icon">🏙</span><div><h4 style="color:var(--h5-label)">★ 函館連住3晚（8/8–10）</h4><p>同一飯店連住3晚，check-in一次行李不用搬移。8/9 恵山・8/10 工作日都可從容出發回來。WiFi與書桌是關鍵需求。</p></div></div>
+    <div class="info-card"><span class="info-icon">⚠️</span><div><h4 style="color:var(--red)">8/11 還車最重要提醒</h4><p>D8 大沼→札幌約2.5小時。<strong>16:30前必須出發</strong>，才能19:30前抵達札幌駅前還車店。可於函館朝市後直接北上。</p></div></div>
+    <div class="info-card"><span class="info-icon">🌋</span><div><h4>恵山火山（8/9）注意</h4><p>出發前至「道の駅なとわ・えさん」確認當日火山活動狀況。住函館連住飯店後可輕鬆往返，無需另外移動行李。</p></div></div>
+    <div class="info-card"><span class="info-icon">🎋</span><div><h4>姥神大神宮渡御祭</h4><p>江差の北海道最古老祭典（約8/9–11）。8/8 於江差停留時若祭典日期吻合，可現場體驗！2026年正式日期請出發前確認。</p></div></div>
+  </div>
+</section>
+</div>
+
+<footer>
+  <p><strong>北海道道南之旅 Ver.4　住宿色彩版</strong>　|　私人旅遊顧問專屬規劃</p>
+  <p style="margin-top:.5rem">2026年8月4日（火）〜 8月13日（木）　|　ニッポンレンタカー ¥82,350</p>
+  <p style="margin-top:.5rem;font-size:.72rem;opacity:.6">祭典日期・景點開放時間請出發前確認 / 恵山火山需當日確認活動狀況 / 松前住宿選項較少建議提早預訂</p>
+</footer>
+
+<script>
+function tog(id){
+  document.getElementById(id).classList.toggle('open');
+}
+</script>
+</body>
+</html>
